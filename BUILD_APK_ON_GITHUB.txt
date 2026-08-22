@@ -1,0 +1,7 @@
+طريقة البناء من الهاتف:
+1) ارفع محتويات هذا المشروع إلى GitHub في مستودع جديد.
+2) افتح Actions.
+3) اختر Build APK.
+4) اضغط Run workflow.
+5) بعد نجاح البناء افتح العملية ثم Artifacts.
+6) نزّل Qawafil-Aswad-AlTareeq-APK ثم فك الضغط لتحصل على app-debug.apk.
